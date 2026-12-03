@@ -1,6 +1,6 @@
-import type { StorybookConfig } from 'storybook-solidjs-vite';
+import { defineMain } from 'storybook-solidjs-vite/node';
 
-const config: StorybookConfig = {
+export default defineMain({
   "stories": [
     "../src/**/*.mdx",
     "../src/**/*.stories.@(js|jsx|mjs|ts|tsx)"
@@ -12,5 +12,4 @@ const config: StorybookConfig = {
     "@storybook/addon-docs"
   ],
   "framework": "storybook-solidjs-vite"
-};
-export default config;
+});
