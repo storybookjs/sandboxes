@@ -15,32 +15,8 @@
 </p>
 
 <details>
-  <summary><b>CRA</b></summary>
-  <ul>
-    <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/cra/default-js/after-storybook?preset=node"
-      >
-        Create React App Latest (Webpack | JavaScript)
-      </a>
-    </li>
-    <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/cra/default-ts/after-storybook?preset=node"
-      >
-        Create React App Latest (Webpack | TypeScript)
-      </a>
-    </li>
-  </ul>
-</details>
-
-<details>
   <summary><b>Nextjs</b></summary>
   <ul>
-    <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/nextjs/14-ts/after-storybook?preset=node"
-      >
-        Next.js v14.2 (Webpack | TypeScript)
-      </a>
-    </li>
     <li>
       <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/nextjs/15-ts/after-storybook?preset=node"
       >
@@ -65,12 +41,6 @@
 <details>
   <summary><b>Nextjs-vite</b></summary>
   <ul>
-    <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/nextjs-vite/14-ts/after-storybook?preset=node"
-      >
-        Next.js v14 (Vite | TypeScript)
-      </a>
-    </li>
     <li>
       <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/nextjs-vite/15-ts/after-storybook?preset=node"
       >
@@ -107,6 +77,12 @@
         React Prerelease (Vite | TypeScript)
       </a>
     </li>
+    <li>
+      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/react-vite/typescript-7-ts/after-storybook?preset=node"
+      >
+        React with TypeScript 7.1 (Vite | TypeScript)
+      </a>
+    </li>
   </ul>
 </details>
 
@@ -117,12 +93,6 @@
       <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/react-webpack/18-ts/after-storybook?preset=node"
       >
         React Latest (Webpack | TypeScript)
-      </a>
-    </li>
-    <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/react-webpack/17-ts/after-storybook?preset=node"
-      >
-        React v17 (Webpack | TypeScript)
       </a>
     </li>
     <li>
@@ -159,6 +129,18 @@
 </details>
 
 <details>
+  <summary><b>Astro-vite</b></summary>
+  <ul>
+    <li>
+      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/astro-vite/default-ts/after-storybook?preset=node"
+      >
+        Astro Latest (Vite | TypeScript)
+      </a>
+    </li>
+  </ul>
+</details>
+
+<details>
   <summary><b>Tanstack-react-router</b></summary>
   <ul>
     <li>
@@ -186,21 +168,15 @@
   <summary><b>Vue3-vite</b></summary>
   <ul>
     <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/vue3-vite/default-js/after-storybook?preset=node"
-      >
-        Vue v3 (Vite | JavaScript)
-      </a>
-    </li>
-    <li>
       <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/vue3-vite/default-ts/after-storybook?preset=node"
       >
         Vue v3 (Vite | TypeScript)
       </a>
     </li>
     <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/vue3-vite/docgen-server-ts/after-storybook?preset=node"
+      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/vue3-vite/prerelease-ts/after-storybook?preset=node"
       >
-        Vue Server Docgen v3 (Vite | TypeScript)
+        Vue v3 Prerelease (Vite | TypeScript)
       </a>
     </li>
   </ul>
@@ -221,12 +197,6 @@
 <details>
   <summary><b>Html-vite</b></summary>
   <ul>
-    <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/html-vite/default-js/after-storybook?preset=node"
-      >
-        HTML Latest (Vite | JavaScript)
-      </a>
-    </li>
     <li>
       <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/html-vite/default-ts/after-storybook?preset=node"
       >
@@ -251,12 +221,6 @@
 <details>
   <summary><b>Svelte-vite</b></summary>
   <ul>
-    <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/svelte-vite/default-js/after-storybook?preset=node"
-      >
-        Svelte Latest (Vite | JavaScript)
-      </a>
-    </li>
     <li>
       <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/svelte-vite/default-ts/after-storybook?preset=node"
       >
@@ -306,9 +270,9 @@
       </a>
     </li>
     <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/angular-vite/docgen-server-ts/after-storybook?preset=node"
+      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/angular-vite/typescript-7-ts/after-storybook?preset=node"
       >
-        Angular CLI Server Docgen Latest (Vite | TypeScript)
+        Angular CLI with TypeScript 7.1 (Vite | TypeScript)
       </a>
     </li>
   </ul>
@@ -317,12 +281,6 @@
 <details>
   <summary><b>Lit-vite</b></summary>
   <ul>
-    <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/lit-vite/default-js/after-storybook?preset=node"
-      >
-        Lit Latest (Vite | JavaScript)
-      </a>
-    </li>
     <li>
       <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/lit-vite/default-ts/after-storybook?preset=node"
       >
@@ -348,33 +306,15 @@
   <summary><b>Preact-vite</b></summary>
   <ul>
     <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/preact-vite/default-js/after-storybook?preset=node"
-      >
-        Preact Latest (Vite | JavaScript)
-      </a>
-    </li>
-    <li>
       <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/preact-vite/default-ts/after-storybook?preset=node"
       >
         Preact Latest (Vite | TypeScript)
       </a>
     </li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>Ember</b></summary>
-  <ul>
     <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/ember/3-js/after-storybook?preset=node"
+      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/preact-vite/10-ts/after-storybook?preset=node"
       >
-        Ember v3 (Webpack | JavaScript)
-      </a>
-    </li>
-    <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/ember/default-js/after-storybook?preset=node"
-      >
-        Ember v4 (Webpack | JavaScript)
+        Preact v10 (Vite | TypeScript)
       </a>
     </li>
   </ul>
@@ -405,12 +345,6 @@
       <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/internal/react18-webpack-babel/after-storybook?preset=node"
       >
         React with Babel Latest (Webpack | TypeScript)
-      </a>
-    </li>
-    <li>
-      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/internal/react16-webpack/after-storybook?preset=node"
-      >
-        React 16 (Webpack | TypeScript)
       </a>
     </li>
     <li>

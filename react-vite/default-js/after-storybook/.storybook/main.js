@@ -1,7 +1,6 @@
+import { defineMain } from '@storybook/react-vite/node';
 
-
-/** @type { import('@storybook/react-vite').StorybookConfig } */
-const config = {
+export default defineMain({
   "stories": [
     "../src/**/*.mdx",
     "../src/**/*.stories.@(js|jsx|mjs|ts|tsx)"
@@ -10,9 +9,7 @@ const config = {
     "@chromatic-com/storybook",
     "@storybook/addon-vitest",
     "@storybook/addon-a11y",
-    "@storybook/addon-docs",
-    "@storybook/addon-mcp"
+    "@storybook/addon-docs"
   ],
   "framework": "@storybook/react-vite"
-};
-export default config;
+});

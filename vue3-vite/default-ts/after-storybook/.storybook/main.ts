@@ -1,6 +1,6 @@
-import type { StorybookConfig } from '@storybook/vue3-vite';
+import { defineMain } from '@storybook/vue3-vite/node';
 
-const config: StorybookConfig = {
+export default defineMain({
   "stories": [
     "../src/**/*.mdx",
     "../src/**/*.stories.@(js|jsx|mjs|ts|tsx)"
@@ -9,9 +9,7 @@ const config: StorybookConfig = {
     "@chromatic-com/storybook",
     "@storybook/addon-vitest",
     "@storybook/addon-a11y",
-    "@storybook/addon-docs",
-    "@storybook/addon-onboarding"
+    "@storybook/addon-docs"
   ],
   "framework": "@storybook/vue3-vite"
-};
-export default config;
+});
