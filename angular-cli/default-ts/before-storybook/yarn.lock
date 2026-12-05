@@ -175,20 +175,20 @@ __metadata:
   linkType: hard
 
 "@angular/common@npm:^22.3.0":
-  version: 22.3.0
-  resolution: "@angular/common@npm:22.3.0"
+  version: 22.3.2
+  resolution: "@angular/common@npm:22.3.2"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@angular/core": 22.3.0
+    "@angular/core": 22.3.2
     rxjs: ^6.5.3 || ^7.4.0
-  checksum: 10c0/8f2ce295bde81aec5d357216d1c9761778d25b518981ffd1fdefebbfc7c3a7c9d97aa27b6cb86d8f82c000d7a642620689c89582e3521008829c56b125683981
+  checksum: 10c0/d838b7aeb8f9d5bbb94019a4b34dbc64cb68833ea825f74ad38bb4af4d74ae5c7e7d769a14b4bf74064d924e344ba0cc4ff11f125b9c6ac0acb3abf1adeb10ff
   languageName: node
   linkType: hard
 
 "@angular/compiler-cli@npm:^22.3.0":
-  version: 22.3.0
-  resolution: "@angular/compiler-cli@npm:22.3.0"
+  version: 22.3.2
+  resolution: "@angular/compiler-cli@npm:22.3.2"
   dependencies:
     "@babel/core": "npm:8.1.0"
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
@@ -199,7 +199,7 @@ __metadata:
     tslib: "npm:^2.3.0"
     yargs: "npm:^18.0.0"
   peerDependencies:
-    "@angular/compiler": 22.3.0
+    "@angular/compiler": 22.3.2
     typescript: ">=6.0 <6.1"
   peerDependenciesMeta:
     typescript:
@@ -207,26 +207,26 @@ __metadata:
   bin:
     ng-xi18n: bundles/src/bin/ng_xi18n.js
     ngc: bundles/src/bin/ngc.js
-  checksum: 10c0/1eb5fdfd0300c09fef200707b82ba48ae793f77765f79bd5d0b3a8b090778f55fcf96cd44cea9b2cd6756f360a2d8aa3b556fcc0aefeeab9c3afdbb7fc0cac69
+  checksum: 10c0/61b62eadaeff5e4950df04db457d0528d0b467e7255e23fbc663a9ce697bc5e816e132a49578a0ec6684cfed77680bb2b0069412302f4124ce0945633a29b49a
   languageName: node
   linkType: hard
 
 "@angular/compiler@npm:^22.3.0":
-  version: 22.3.0
-  resolution: "@angular/compiler@npm:22.3.0"
+  version: 22.3.2
+  resolution: "@angular/compiler@npm:22.3.2"
   dependencies:
     tslib: "npm:^2.3.0"
-  checksum: 10c0/667045cf8509a2a9f774031c98c59e97242112efe58fc6bc227719f281428fe6b6932ed96b133ea65e6a2038ce19954bb8c25cc22744e2c6ca731f46f68b3f81
+  checksum: 10c0/6f160714f1f5de98400c18248fcf35ae4acaedb16edf01c07843d12ee4d001407accb94cc09b44f19d6ea4700663965cf43cf255b6ea1b060c8667d2fc8ba431
   languageName: node
   linkType: hard
 
 "@angular/core@npm:^22.3.0":
-  version: 22.3.0
-  resolution: "@angular/core@npm:22.3.0"
+  version: 22.3.2
+  resolution: "@angular/core@npm:22.3.2"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@angular/compiler": 22.3.0
+    "@angular/compiler": 22.3.2
     rxjs: ^6.5.3 || ^7.4.0
     zone.js: ~0.15.0 || ~0.16.0
   peerDependenciesMeta:
@@ -234,69 +234,69 @@ __metadata:
       optional: true
     zone.js:
       optional: true
-  checksum: 10c0/e40c59d8baac3ca4c48fde761f5bec92e3549e0817eb1a7636ed14d3a392a042bb584f04fd55411edc40559d7db35ac89663e65c3104b8f9f7b4958655421445
+  checksum: 10c0/bd835776c2bdf74d061e324fdaab133d06709350a7915b006c71b933eff9a83139552a87506a417f8fa383ff936bab43ef3f58d8fbabf27569d0f085a832523d
   languageName: node
   linkType: hard
 
 "@angular/forms@npm:^22.3.0":
-  version: 22.3.0
-  resolution: "@angular/forms@npm:22.3.0"
+  version: 22.3.2
+  resolution: "@angular/forms@npm:22.3.2"
   dependencies:
     "@standard-schema/spec": "npm:^1.0.0"
     tslib: "npm:^2.3.0"
     zod: "npm:^4.0.10"
   peerDependencies:
-    "@angular/common": 22.3.0
-    "@angular/core": 22.3.0
-    "@angular/platform-browser": 22.3.0
+    "@angular/common": 22.3.2
+    "@angular/core": 22.3.2
+    "@angular/platform-browser": 22.3.2
     rxjs: ^6.5.3 || ^7.4.0
-  checksum: 10c0/01d02811877887baf92d113d44250eee582abad9ec803fae109593b4e5b71e2e995eb576fb500785a1f268435362954ef363272f21789ca10be8b443a77fcc01
+  checksum: 10c0/66d71a7bcb89af0240d37d46ed4af967c565e7e923099ba3ffa600e0fc163263a0970826c2711022abdc87bfc0a585da8bbb2b28122013b46a09276d4a938cfb
   languageName: node
   linkType: hard
 
 "@angular/platform-browser@npm:^22.3.0":
-  version: 22.3.0
-  resolution: "@angular/platform-browser@npm:22.3.0"
+  version: 22.3.2
+  resolution: "@angular/platform-browser@npm:22.3.2"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@angular/animations": 22.3.0
-    "@angular/common": 22.3.0
-    "@angular/core": 22.3.0
+    "@angular/animations": 22.3.2
+    "@angular/common": 22.3.2
+    "@angular/core": 22.3.2
   peerDependenciesMeta:
     "@angular/animations":
       optional: true
-  checksum: 10c0/845b0790e2e3fa88aeb3ce9a61666061248f0357e0b6d8eeb2c07d16264005012c8ab1ac2492b7a87cd93fd124870c0096234c7b5b28c25d355c266e3b5bf179
+  checksum: 10c0/68ccdb3101af8c0e188dff8848fea93e4138b06c916222e51f5582db93a7d95ccd2e561b52b8329ab65e7356f3840ec70389d11b2d22bf7f50462197b8a64c8d
   languageName: node
   linkType: hard
 
 "@angular/platform-server@npm:^22.3.0":
-  version: 22.3.0
-  resolution: "@angular/platform-server@npm:22.3.0"
+  version: 22.3.2
+  resolution: "@angular/platform-server@npm:22.3.2"
   dependencies:
     tslib: "npm:^2.3.0"
     xhr2: "npm:^0.2.0"
   peerDependencies:
-    "@angular/common": 22.3.0
-    "@angular/compiler": 22.3.0
-    "@angular/core": 22.3.0
-    "@angular/platform-browser": 22.3.0
+    "@angular/common": 22.3.2
+    "@angular/compiler": 22.3.2
+    "@angular/core": 22.3.2
+    "@angular/platform-browser": 22.3.2
     rxjs: ^6.5.3 || ^7.4.0
-  checksum: 10c0/9e11eadd49f19d7729d6804bd664edf37a6c0f19906daa2caaed80e23e015fa27e321a29a41bf57c7e2a1f351794bcbd4659e96bffefdc1d35bfdc581caad758
+  checksum: 10c0/59c4e0478ba33f67ab203923aa6058223a3bae16a9990dacd3dc9cb39bab77f676aada5183d4b52a8409acdddaeedde6d328587672498548158481c819b5cb90
   languageName: node
   linkType: hard
 
 "@angular/router@npm:^22.3.0":
-  version: 22.3.0
-  resolution: "@angular/router@npm:22.3.0"
+  version: 22.3.2
+  resolution: "@angular/router@npm:22.3.2"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@angular/common": 22.3.0
-    "@angular/core": 22.3.0
-    "@angular/platform-browser": 22.3.0
+    "@angular/common": 22.3.2
+    "@angular/core": 22.3.2
+    "@angular/platform-browser": 22.3.2
     rxjs: ^6.5.3 || ^7.4.0
-  checksum: 10c0/5067a5af750271f71c182ab2e7eeb6c4bb7bd7da70ec40ef2630cf85e6f008efc788b646475aa58cc3ab5378350a2fc337cea318742384b225a784ca4bcff99b
+  checksum: 10c0/fce2915187ade20771cecff4054f943183654f83de0194053acbecafa13fedb8f6ea000728e98d7f5edaeecd3e4ff24dbb9782263d58fe2c34e25f3d97cd49b4
   languageName: node
   linkType: hard
 
@@ -2464,9 +2464,9 @@ __metadata:
   linkType: hard
 
 "css-what@npm:^8.0.0":
-  version: 8.0.0
-  resolution: "css-what@npm:8.0.0"
-  checksum: 10c0/11053f3da58abda961bf3ddc9de28a1d84e2e072a7a6873e68bfce7d0796b55800a41e31c0857b632b71d1a3fc42d0dd1d8e96237e52f43d7cfd90510040bdd4
+  version: 8.1.0
+  resolution: "css-what@npm:8.1.0"
+  checksum: 10c0/f80793a21b45e94df6f917b94d952d937b7a3d5ae1eabdf9d1bfaa3b0b41e3d0e4c1c2fd21e367bf96b955d5411eba6169c36cf12f63032b9b112e51f27cf20b
   languageName: node
   linkType: hard
 
@@ -3591,9 +3591,9 @@ __metadata:
   linkType: hard
 
 "node-releases@npm:^2.0.64":
-  version: 2.0.66
-  resolution: "node-releases@npm:2.0.66"
-  checksum: 10c0/0f284e14693881992dafea4ee4ed06c6b2b6977378a1c1250d3cd03a0a3616460c215b991f089e9fddb00e28884e453578b0ea410d511a040406f1a3829a49fd
+  version: 2.0.67
+  resolution: "node-releases@npm:2.0.67"
+  checksum: 10c0/7cb74ff547d767377e6628fe1695a232f616ed09544117d899483a027ead3c667b82056d16055f7c69aa7a2d46524aee7c00248c5675c4f4856563333f55d787
   languageName: node
   linkType: hard
 
