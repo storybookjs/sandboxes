@@ -2542,7 +2542,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"magic-string@npm:^1.4.5":
+"magic-string@npm:^1.4.3":
   version: 1.4.5
   resolution: "magic-string@npm:1.4.5"
   dependencies:
@@ -3123,9 +3123,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"storybook-builder-rsbuild@npm:3.6.4":
-  version: 3.6.4
-  resolution: "storybook-builder-rsbuild@npm:3.6.4"
+"storybook-builder-rsbuild@npm:4.0.0":
+  version: 4.0.0
+  resolution: "storybook-builder-rsbuild@npm:4.0.0"
   dependencies:
     "@rsbuild/plugin-type-check": "npm:^1.6.1"
     browser-assert: "npm:^1.2.1"
@@ -3134,7 +3134,7 @@ __metadata:
     constants-browserify: "npm:^1.0.0"
     es-module-lexer: "npm:^1.7.0"
     fs-extra: "npm:^11.4.1"
-    magic-string: "npm:^1.4.5"
+    magic-string: "npm:^1.4.3"
     path-browserify: "npm:^1.0.1"
     pathe: "npm:^2.0.3"
     picocolors: "npm:^1.1.1"
@@ -3146,32 +3146,24 @@ __metadata:
     util: "npm:^0.12.5"
     util-deprecate: "npm:^1.0.2"
   peerDependencies:
-    "@rsbuild/core": ^1.5.0 || ^2.0.0-0
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    storybook: ^10.6.7
-  peerDependenciesMeta:
-    react:
-      optional: true
-    react-dom:
-      optional: true
-    typescript:
-      optional: true
-  checksum: 10c0/39da85606f6984701530a2b013823d4c43a329724b7b9a3dac8ea74152fed6fd25d94861ea6cf5b6f3ae8051d2622fc170aeca85b63ae97ba6ab2e176144fcbf
+    "@rsbuild/core": ^2.0.0
+    storybook: ^11.0.0
+  checksum: 10c0/56f335dabef77c5f248e72ce84076c28a37a0837278213fdf546b5ce92928f69111a5715b0c62575d30d69e552e15d8bf6ad451e5354b3c243b9813a9ee9e23a
   languageName: node
   linkType: hard
 
 "storybook-web-components-rsbuild@npm:latest":
-  version: 3.6.4
-  resolution: "storybook-web-components-rsbuild@npm:3.6.4"
+  version: 4.0.0
+  resolution: "storybook-web-components-rsbuild@npm:4.0.0"
   dependencies:
-    "@storybook/web-components": "npm:^10.6.7"
-    storybook-builder-rsbuild: "npm:3.6.4"
+    "@storybook/web-components": "npm:^11.0.0"
+    storybook-builder-rsbuild: "npm:4.0.0"
   peerDependencies:
-    "@rsbuild/core": ^1.5.0 || ^2.0.0-0
+    "@rsbuild/core": ^2.0.0
     lit: ^2.0.0 || ^3.0.0
-    storybook: ^10.6.7
-  checksum: 10c0/191b9a9eb87a65dcc49a3ecc91f4ecfed521c311655aecf9ed0bd342c2200b3b6bb0f6d386b62c28fe69195f693dcbbdc6e10e7e22ce9e631c85224786fa0227
+    storybook: ^11.0.0
+    typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
+  checksum: 10c0/09c36de65afe4720d1922d760feb5b7f4e33a88f22067f6d3acb22f37dbccf6c19908a6965acf4b46aafcb22061efd8d9c5cd0f132450413fb10774c11565f30
   languageName: node
   linkType: hard
 
