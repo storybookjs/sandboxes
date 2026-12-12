@@ -1,11 +1,5 @@
 # AGENTS.md
 
-## Commands
-
-- `yarn run dev` - Start the dev server
-- `yarn run build` - Build the app for production
-- `yarn run preview` - Preview the production build locally
-
 ## Docs
 
 - Rsbuild: https://rsbuild.rs/llms.txt
