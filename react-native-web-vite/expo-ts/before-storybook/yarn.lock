@@ -1008,7 +1008,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@expo/env@npm:^2.6.0, @expo/env@npm:~2.6.0":
+"@expo/env@npm:^2.6.0":
+  version: 2.7.0
+  resolution: "@expo/env@npm:2.7.0"
+  dependencies:
+    chalk: "npm:^4.0.0"
+    debug: "npm:^4.3.4"
+  checksum: 10c0/aa11986c6a7fb745e254a9a0488cc2d8c055f2086e18dad48be10c008215d5580e7eac9e8b08353e90db5fe0428a321927b161cc4b4096dbcf09d3127d6ca44e
+  languageName: node
+  linkType: hard
+
+"@expo/env@npm:~2.6.0":
   version: 2.6.0
   resolution: "@expo/env@npm:2.6.0"
   dependencies:
@@ -1060,7 +1070,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@expo/json-file@npm:^11.2.1, @expo/json-file@npm:~11.2.1":
+"@expo/json-file@npm:^11.2.1, @expo/json-file@npm:^11.3.0":
+  version: 11.3.0
+  resolution: "@expo/json-file@npm:11.3.0"
+  dependencies:
+    "@babel/code-frame": "npm:^7.20.0"
+    json5: "npm:^2.2.3"
+  checksum: 10c0/4893e39b195688124a60e737e1ecdaa9c63a41bd9b5012040950f9e96e80710d561e8b9370e107d51d2e30bb5608207fdf3cda8e15cd6b7013693478d6130852
+  languageName: node
+  linkType: hard
+
+"@expo/json-file@npm:~11.2.1":
   version: 11.2.1
   resolution: "@expo/json-file@npm:11.2.1"
   dependencies:
@@ -1233,25 +1253,25 @@ __metadata:
   linkType: hard
 
 "@expo/osascript@npm:^2.8.1":
-  version: 2.8.1
-  resolution: "@expo/osascript@npm:2.8.1"
+  version: 2.9.0
+  resolution: "@expo/osascript@npm:2.9.0"
   dependencies:
     "@expo/spawn-async": "npm:^1.8.0"
-  checksum: 10c0/e9237ea4524108a4d99d271da0cbd7eb1a7a001597fe574e463e784ad7c564e597ca6a0a9d0fedeab718bf251e2374a522a6d20d7441ffd60d1bc897b2761721
+  checksum: 10c0/c80b44dacdc71a5e15b5e69954799ee4a745d1cc48ee85eb4b1dd937436e6ba308a8a31ce1e642a5f42530942b393434c6fbd9ec745fba4ba88b29ac44c8d362
   languageName: node
   linkType: hard
 
 "@expo/package-manager@npm:^1.14.2":
-  version: 1.14.2
-  resolution: "@expo/package-manager@npm:1.14.2"
+  version: 1.15.0
+  resolution: "@expo/package-manager@npm:1.15.0"
   dependencies:
-    "@expo/json-file": "npm:^11.2.1"
+    "@expo/json-file": "npm:^11.3.0"
     "@expo/spawn-async": "npm:^1.8.0"
     chalk: "npm:^4.0.0"
     npm-package-arg: "npm:^11.0.0"
     ora: "npm:^3.4.0"
     resolve-workspace-root: "npm:^2.0.0"
-  checksum: 10c0/633d32cc236f7a051cdea4dfea62829078e67ea2a0213a66d0c1dd51b30e210d187bf372515e4466ea54bcbacc86c199855477a33e6d3ac10ceb2a0137c9e238
+  checksum: 10c0/df8ed16753d800ad0c1127aaac8f6b90600cd1a8207e8803d21e1806b6308d1a807184be6c128975b745e82283faf4f875099b104f41570ffd9701f3f5ba892a
   languageName: node
   linkType: hard
 
@@ -2849,9 +2869,9 @@ __metadata:
   linkType: hard
 
 "electron-to-chromium@npm:^1.5.486":
-  version: 1.5.503
-  resolution: "electron-to-chromium@npm:1.5.503"
-  checksum: 10c0/f943e954438f7be0f775ccc581fac95e9fded07161fd6674f8a690fb3fa19a6585be61e885f117f04b6e7ad27be6812f37ed2301fcf3c832c100396f4136bfee
+  version: 1.5.505
+  resolution: "electron-to-chromium@npm:1.5.505"
+  checksum: 10c0/695a505cc6395f62bbab4e28a87b3f81d49451990438b8bffbb81cfe20067c77fe6cf00342ce612789608c58f0eea3d2d013057c70449a8b51fec1139465a75c
   languageName: node
   linkType: hard
 
@@ -3363,9 +3383,9 @@ __metadata:
   linkType: hard
 
 "fetch-nodeshim@npm:^0.4.10, fetch-nodeshim@npm:^0.4.11":
-  version: 0.4.11
-  resolution: "fetch-nodeshim@npm:0.4.11"
-  checksum: 10c0/a859d2d189ba2ee53f7bcc5b607bfdabb70e86e5acd2be99f4c4951ed9075d382c64fb6ee353c081d4edc3ce2f05590ab3c54e390dfc7d14196cabde24957170
+  version: 0.4.12
+  resolution: "fetch-nodeshim@npm:0.4.12"
+  checksum: 10c0/1222a39270209496d4d5b8932a6e92ca70251c7243d02b915b4dfe7b2c57ce76351468a30e90fb3a6e960eaabc2ed12ca3adb491363df05d6f774d5ec57b20df
   languageName: node
   linkType: hard
 
@@ -4461,9 +4481,9 @@ __metadata:
   linkType: hard
 
 "multitars@npm:^1.0.2":
-  version: 1.0.3
-  resolution: "multitars@npm:1.0.3"
-  checksum: 10c0/888debee8955a3083183c9d41232a522034e5c05f88e965b2e7b101410f383065d2b8d8663885423af3e4d1a3f9fc519749c3304da3531dc4f68f088a78ad894
+  version: 1.0.5
+  resolution: "multitars@npm:1.0.5"
+  checksum: 10c0/a275fec9a153d454ee893d7b40aff6ad8fa29cd81e606bca290657c98ecdd9c3d7a9d87a76c8dc7d3b25b883be5610b989501e503661d7694596bc6277d7c2a1
   languageName: node
   linkType: hard
 
@@ -4521,9 +4541,9 @@ __metadata:
   linkType: hard
 
 "node-releases@npm:^2.0.64":
-  version: 2.0.67
-  resolution: "node-releases@npm:2.0.67"
-  checksum: 10c0/7cb74ff547d767377e6628fe1695a232f616ed09544117d899483a027ead3c667b82056d16055f7c69aa7a2d46524aee7c00248c5675c4f4856563333f55d787
+  version: 2.0.68
+  resolution: "node-releases@npm:2.0.68"
+  checksum: 10c0/c3eafa24ee25af8dd7e9c32de28825366ffcef1f580c88b85c4cd9c7be337fa6896982905fdb701b756a128aca3a69088aa991e7ad0923d0f0eab8be616474d3
   languageName: node
   linkType: hard
 
@@ -5784,8 +5804,8 @@ __metadata:
   linkType: hard
 
 "ws@npm:^7, ws@npm:^7.5.10":
-  version: 7.5.14
-  resolution: "ws@npm:7.5.14"
+  version: 7.5.15
+  resolution: "ws@npm:7.5.15"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ^5.0.2
@@ -5794,13 +5814,13 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: 10c0/cdd7bf9a34d35d836c39992bfd22993d33c56c43c8bdbf523958b5517c5654aa500381a41fd71f164996b079fccba67ee60135e87c9c1a1d2fbf30127760e31e
+  checksum: 10c0/6ed42f65c38e08e1f190e24ced576831a87696cf0cc98a861de2cc0e55c678232665b22095a81238dcc0c868627b4538d94d949284c704c073d3b2c4f687bb8f
   languageName: node
   linkType: hard
 
 "ws@npm:^8.12.1":
-  version: 8.23.1
-  resolution: "ws@npm:8.23.1"
+  version: 8.23.2
+  resolution: "ws@npm:8.23.2"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ">=5.0.2"
@@ -5809,7 +5829,7 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: 10c0/32af99bf5f81d55a76446de997d4335e4a2597f2d70ed6e1955fad2df397f48ed076ccc26595980890b71da68e72bfa87f7a99f7a8d2e8f65f2a998ea32b8c68
+  checksum: 10c0/ed6dbe8af82a68ee3cd4229ad39cd2f292543e179d0625cdb937bcc7aa9ac1978c03379c62656ed1e70c9034ad87daa839b2e2bc835bf3249ec16800addf084e
   languageName: node
   linkType: hard
 
