@@ -712,9 +712,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/devtools-bundler-core@npm:0.1.4":
-  version: 0.1.4
-  resolution: "@tanstack/devtools-bundler-core@npm:0.1.4"
+"@tanstack/devtools-bundler-core@npm:0.1.5":
+  version: 0.1.5
+  resolution: "@tanstack/devtools-bundler-core@npm:0.1.5"
   dependencies:
     "@tanstack/devtools-client": "npm:0.0.8"
     "@tanstack/devtools-event-bus": "npm:0.4.3"
@@ -723,7 +723,7 @@ __metadata:
     magic-string: "npm:^0.30.0"
     oxc-parser: "npm:^0.120.0"
     picomatch: "npm:^4.0.5"
-  checksum: 10c0/c5f5df1f404ea92cde9742bcf199598670b59408f91916c7cb1dd682b79d1db58dbfb2decb350e7b65ebf6e3f4f10fe971d57b000e9ae8235e0e7134a1e86556
+  checksum: 10c0/6b22827c16e1ea85c28214ff4c1b26ee6c08007885aafd187387556db891f9222d69ecb75fcadab08d6abbbc667106d840df1813e02bbaebf3b45a3c4155f92c
   languageName: node
   linkType: hard
 
@@ -746,36 +746,36 @@ __metadata:
   linkType: hard
 
 "@tanstack/devtools-event-client@npm:^0.5.0":
-  version: 0.5.1
-  resolution: "@tanstack/devtools-event-client@npm:0.5.1"
-  checksum: 10c0/994036fdaf3b09ed8bfeb6fe20a0321356b62179722620e0df06f1b33562b96984eb42a36b591746769f3c6e9ca0726e8719b91bce2a41431c00528fabb4c188
+  version: 0.5.2
+  resolution: "@tanstack/devtools-event-client@npm:0.5.2"
+  checksum: 10c0/6054268befd3e1c1c7aa475e12f4d20510bd1500c08816d017f4478c8fe24cbbe0a3b9aa4819471898fde744c031ebd5a371e6212d1c664447a35fba161beb41
   languageName: node
   linkType: hard
 
-"@tanstack/devtools-vite@npm:^0.8.0":
-  version: 0.8.7
-  resolution: "@tanstack/devtools-vite@npm:0.8.7"
+"@tanstack/devtools-vite@npm:0.8.8":
+  version: 0.8.8
+  resolution: "@tanstack/devtools-vite@npm:0.8.8"
   dependencies:
-    "@tanstack/devtools-bundler-core": "npm:0.1.4"
+    "@tanstack/devtools-bundler-core": "npm:0.1.5"
     "@tanstack/devtools-client": "npm:0.0.8"
     "@tanstack/devtools-event-bus": "npm:0.4.3"
     chalk: "npm:^5.6.2"
   peerDependencies:
     vite: ^6.0.0 || ^7.0.0 || ^8.0.0
-  checksum: 10c0/ed972de740450ea2be8d3d2cc22f116619ffeb5653568ef340bc654b215559768ee30a9ad29c2c1a0f823755b1977cc93367378d2f8c3fc343c26feec340ccda
+  checksum: 10c0/e70e75b6f3583221e7973c36600c5878f159c2e4f42e3b45127c3c5a1f1607bd927cfc1d81c1967f5129cc6acda370f86044d7768c0bc362737313dad12316bd
   languageName: node
   linkType: hard
 
-"@tanstack/devtools@npm:0.17.0":
-  version: 0.17.0
-  resolution: "@tanstack/devtools@npm:0.17.0"
+"@tanstack/devtools@npm:0.17.2":
+  version: 0.17.2
+  resolution: "@tanstack/devtools@npm:0.17.2"
   dependencies:
     "@neodrag/core": "npm:3.0.0-next.11"
     "@tanstack/devtools-client": "npm:0.0.8"
     "@tanstack/devtools-event-bus": "npm:0.4.3"
     clsx: "npm:^2.1.1"
     goober: "npm:^2.1.16"
-  checksum: 10c0/f23a663f7d5630e6845033adf30577def0d0d71d2763990106b4afa55a5461fcc2d6a99d13849b8e42c5960d7c1a3acf0e4052cc9695ead8681684f51b61b006
+  checksum: 10c0/cb40c1046ba211149fd929b787578048ac3b2f36267cc1bcd64fd802b692bd76ada788a06298cc7b97cb07049120d3419359aa66b414b65423f34b59e9596e9f
   languageName: node
   linkType: hard
 
@@ -786,17 +786,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/react-devtools@npm:^0.10.0":
-  version: 0.10.15
-  resolution: "@tanstack/react-devtools@npm:0.10.15"
+"@tanstack/react-devtools@npm:0.10.17":
+  version: 0.10.17
+  resolution: "@tanstack/react-devtools@npm:0.10.17"
   dependencies:
-    "@tanstack/devtools": "npm:0.17.0"
+    "@tanstack/devtools": "npm:0.17.2"
   peerDependencies:
     "@types/react": ">=16.8"
     "@types/react-dom": ">=16.8"
     react: ">=16.8"
     react-dom: ">=16.8"
-  checksum: 10c0/d3b8844e0954d0d44032adcc0f4bf5d49035c23c5e504e27665640dbd72efde98b26e0b484bbdadac86b282a4b2623f3715c7dcbf6f057502f511b549a0a98a2
+  checksum: 10c0/dfdd6d6bf5e8b9ce182bde28461ccf5d91e9e89df94199e3dea2f4bbadeb7bd119ad5225d9066cf79f35a7cc1c9e2a695acf3115beead3f1ae0d975d692cad78
   languageName: node
   linkType: hard
 
@@ -1051,11 +1051,11 @@ __metadata:
   linkType: hard
 
 "baseline-browser-mapping@npm:^2.11.37":
-  version: 2.11.44
-  resolution: "baseline-browser-mapping@npm:2.11.44"
+  version: 2.11.45
+  resolution: "baseline-browser-mapping@npm:2.11.45"
   bin:
     baseline-browser-mapping: dist/cli.cjs
-  checksum: 10c0/7dbbcc320456277c27212645bad35913271d06346de6aa79ae245c900db992feb7935814d922c1ddb24dfca0756187a27ec15306b7fff58d625da1877e85937d
+  checksum: 10c0/32c4dbc87bf4bdf32cbc5d1f386439ae013869f070ec225eedeea5e8a087d1964dd3a50a0174a587b7f7ce134848c28d3c5512269a7624e7d4800531190bae57
   languageName: node
   linkType: hard
 
@@ -1064,8 +1064,8 @@ __metadata:
   resolution: "before-storybook@workspace:."
   dependencies:
     "@tailwindcss/vite": "npm:^4.1.18"
-    "@tanstack/devtools-vite": "npm:^0.8.0"
-    "@tanstack/react-devtools": "npm:^0.10.0"
+    "@tanstack/devtools-vite": "npm:0.8.8"
+    "@tanstack/react-devtools": "npm:0.10.17"
     "@tanstack/react-router": "npm:1.171.0"
     "@tanstack/react-router-devtools": "npm:1.167.5"
     "@tanstack/router-cli": "npm:^1.132.0"
@@ -1105,9 +1105,9 @@ __metadata:
   linkType: hard
 
 "caniuse-lite@npm:^1.0.30001826":
-  version: 1.0.30001834
-  resolution: "caniuse-lite@npm:1.0.30001834"
-  checksum: 10c0/d31cec9464c46efc25b070143b1436cc842a6b80e2f6e5785177b911d007f42d847df07c2015e3019432c61ad6429e965a79a1c078740b7044df90bf76d52cbb
+  version: 1.0.30001835
+  resolution: "caniuse-lite@npm:1.0.30001835"
+  checksum: 10c0/e471c4c5becc8e4d9c2339ca024c5a190a6dcbb092d91b07f2e444d4df0cc9006b482c395e7f16a3650176ce1bb7e285348797d7191d32487ddd69d0b13af95b
   languageName: node
   linkType: hard
 
@@ -1182,9 +1182,9 @@ __metadata:
   linkType: hard
 
 "electron-to-chromium@npm:^1.5.486":
-  version: 1.5.510
-  resolution: "electron-to-chromium@npm:1.5.510"
-  checksum: 10c0/d1f0991a6d613d20223c4d28b29fbf76bd66ac2d01e30afec48d8a665f4007bb41e7fef6d1371498ee481eb0f0d0920634191e9acb014c50931e03afc44b1e68
+  version: 1.5.512
+  resolution: "electron-to-chromium@npm:1.5.512"
+  checksum: 10c0/bb9333f2cc15230f09da06d8c99dd687914855124b1768b34e35359ab665a49ef19025377ff6552b24dea166cd08b98cb8008fa9e5df047c3ea474b7085a7199
   languageName: node
   linkType: hard
 
@@ -1470,11 +1470,11 @@ __metadata:
   linkType: hard
 
 "magic-string@npm:^1.1.0":
-  version: 1.5.0
-  resolution: "magic-string@npm:1.5.0"
+  version: 1.5.1
+  resolution: "magic-string@npm:1.5.1"
   dependencies:
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
-  checksum: 10c0/f0faabd1e35546fa2261f4d8f5e10d9705b6a6744efe1ad7e34e735d60950a12e54f39d1bfe7378015ee2ece7f2c5ef4729e237d4d125f88276f5662368f6cbb
+  checksum: 10c0/814ea2dc38f63d1b40a6ab1084405783d7a511878d469ac5ad1d7fdd6580f626090eaa9bb9d312557e39850c7441da7fa9c2e848d2b6e31f8a2f7f69fa6af102
   languageName: node
   linkType: hard
 

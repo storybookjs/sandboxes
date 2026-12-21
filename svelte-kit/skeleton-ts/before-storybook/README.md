@@ -15,7 +15,7 @@ To recreate this project with the same configuration:
 
 ```sh
 # recreate this project
-npx sv@1.10.0 create --template minimal --types ts --no-install before-storybook
+npx sv@1.11.0 create --template minimal --types ts --no-add-ons --no-install before-storybook
 ```
 
 ## Adding features
