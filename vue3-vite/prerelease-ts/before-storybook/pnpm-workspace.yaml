@@ -1,0 +1,11 @@
+packages:
+  - .
+nodeLinker: hoisted
+minimumReleaseAge: 4320
+minimumReleaseAgeExclude:
+  - vue
+  - "@vue/compiler-*"
+  - "@vue/runtime-*"
+  - "@vue/reactivity"
+  - "@vue/server-renderer"
+  - "@vue/shared"

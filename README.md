@@ -227,6 +227,12 @@
         Svelte Latest (Vite | TypeScript)
       </a>
     </li>
+    <li>
+      <a        href="https://stackblitz.com/github/storybookjs/sandboxes/tree/main/svelte-vite/typescript-7-ts/after-storybook?preset=node"
+      >
+        Svelte with TypeScript 7.1 (Vite | TypeScript)
+      </a>
+    </li>
   </ul>
 </details>
 

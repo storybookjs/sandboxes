@@ -1,0 +1,17 @@
+packages:
+  - .
+nodeLinker: hoisted
+minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  - "@analogjs/vite-plugin-angular"
+  - "@storybook/*"
+  - storybook-addon-pseudo-states
+  - storybook
+  - sb
+  - create-storybook
+  - eslint-plugin-storybook
+  - vite-plugin-storybook-nextjs
+  - "@chromatic-com/storybook"
+  - chromatic
+allowBuilds:
+  esbuild: true

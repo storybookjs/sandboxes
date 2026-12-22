@@ -1,0 +1,23 @@
+ignoredBuiltDependencies:
+  - sharp
+  - unrs-resolver
+packages:
+  - .
+nodeLinker: hoisted
+minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  - next
+  - "@next/*"
+  - eslint-config-next
+  - "@tailwindcss/turbopack"
+  - "@storybook/*"
+  - storybook-addon-pseudo-states
+  - storybook
+  - sb
+  - create-storybook
+  - eslint-plugin-storybook
+  - vite-plugin-storybook-nextjs
+  - "@chromatic-com/storybook"
+  - chromatic
+allowBuilds:
+  esbuild: true
