@@ -1,0 +1,12 @@
+ignoredBuiltDependencies:
+  - sharp
+  - unrs-resolver
+packages:
+  - .
+nodeLinker: hoisted
+minimumReleaseAge: 4320
+minimumReleaseAgeExclude:
+  - next
+  - "@next/*"
+  - eslint-config-next
+  - "@tailwindcss/turbopack"

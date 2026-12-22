@@ -5,7 +5,7 @@
 Install the dependencies:
 
 ```bash
-yarn install
+pnpm install
 ```
 
 ## Get started
@@ -13,19 +13,19 @@ yarn install
 Start the dev server, and the app will be available at [http://localhost:3000](http://localhost:3000).
 
 ```bash
-yarn run dev
+pnpm run dev
 ```
 
 Build the app for production:
 
 ```bash
-yarn run build
+pnpm run build
 ```
 
 Preview the production build locally:
 
 ```bash
-yarn run preview
+pnpm run preview
 ```
 
 ## Learn more

@@ -9,4 +9,4 @@
 
 ### ESLint
 
-- Run `yarn run lint` to lint your code
+- Run `pnpm run lint` to lint your code

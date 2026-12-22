@@ -1,0 +1,10 @@
+packages:
+  - .
+nodeLinker: hoisted
+minimumReleaseAge: 4320
+minimumReleaseAgeExclude:
+  - "@sveltejs/ts-content-mapper"
+  - "@sveltejs/load-config"
+  - svelte2tsx
+  - typescript
+  - "@typescript/typescript-*"
