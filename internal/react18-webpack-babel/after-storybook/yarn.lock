@@ -34,14 +34,14 @@ __metadata:
   linkType: hard
 
 "@babel/core@npm:latest":
-  version: 8.1.8
-  resolution: "@babel/core@npm:8.1.8"
+  version: 8.1.9
+  resolution: "@babel/core@npm:8.1.9"
   dependencies:
     "@babel/code-frame": "npm:^8.1.8"
-    "@babel/generator": "npm:^8.1.8"
+    "@babel/generator": "npm:^8.1.9"
     "@babel/helper-compilation-targets": "npm:^8.1.5"
     "@babel/helpers": "npm:^8.1.8"
-    "@babel/parser": "npm:^8.1.8"
+    "@babel/parser": "npm:^8.1.9"
     "@babel/template": "npm:^8.1.5"
     "@babel/traverse": "npm:^8.1.8"
     "@babel/types": "npm:^8.1.8"
@@ -54,21 +54,21 @@ __metadata:
     json5: "npm:^2.2.3"
     obug: "npm:^3.0.0"
     verkit: "npm:^0.5.0"
-  checksum: 10c0/c45cd974e77b2a95e7ff2a249d15293a7c8275dfd7a425d3d957bf141332b7bef63226200a403e9bf072eb2529a90da61ac908d626509424c6c566c2078d49c3
+  checksum: 10c0/9f21356aa014727dbc00f70e2d2a264759f0f1a269dc86618f865139c661e72392ff45d269587ab55a0abae77513e8cce5ef9e5a9cadb014fd8f2527c1230a94
   languageName: node
   linkType: hard
 
-"@babel/generator@npm:^8.1.8":
-  version: 8.1.8
-  resolution: "@babel/generator@npm:8.1.8"
+"@babel/generator@npm:^8.1.8, @babel/generator@npm:^8.1.9":
+  version: 8.1.9
+  resolution: "@babel/generator@npm:8.1.9"
   dependencies:
-    "@babel/parser": "npm:^8.1.8"
+    "@babel/parser": "npm:^8.1.9"
     "@babel/types": "npm:^8.1.8"
     "@jridgewell/gen-mapping": "npm:0.4.0-beta.0"
     "@jridgewell/trace-mapping": "npm:^0.3.31"
     "@types/jsesc": "npm:^3.0.3"
     jsesc: "npm:^3.0.2"
-  checksum: 10c0/6fe4d26efb0410f4098c4675e0a292b2d16ad7974b46c064f02381df153ee949530b4374b910fd01d6dfe84c234d4b5a2dc9315c19698134b7e763e523549c8b
+  checksum: 10c0/25e2f5d8def5c7d1d916f5e64be61174d2597463089351c152d02994c2c11ddeeaf09fea0428c3dbe3be772a5dd53b8e1938a878cafec82b009d9a696282cf01
   languageName: node
   linkType: hard
 
@@ -112,15 +112,15 @@ __metadata:
   linkType: hard
 
 "@babel/helper-create-regexp-features-plugin@npm:^8.1.5":
-  version: 8.1.5
-  resolution: "@babel/helper-create-regexp-features-plugin@npm:8.1.5"
+  version: 8.1.9
+  resolution: "@babel/helper-create-regexp-features-plugin@npm:8.1.9"
   dependencies:
     "@babel/helper-annotate-as-pure": "npm:^8.1.5"
-    regexpu-core: "npm:^6.5.4"
+    regexpu-core: "npm:^6.6.0"
     verkit: "npm:^0.5.0"
   peerDependencies:
     "@babel/core": ^8.0.0
-  checksum: 10c0/a219cd3112b03b5aeb3a8ce3876dd041f6570c0bf724684590e8a5a123e5de54f2f1e4ab0306076c0febcdc1d283b75868f58f3d0f38b10b456e56d56b3d71b7
+  checksum: 10c0/2e40108cd951a32a17324381e8eb0d86f3e7ed218ef7612f228dfa090206ce6fd891517c5db45336b1ddc49e09f7d69bdc3323dd8b721d41bf8ab7d52b79712b
   languageName: node
   linkType: hard
 
@@ -269,14 +269,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/parser@npm:^8.1.5, @babel/parser@npm:^8.1.8":
-  version: 8.1.8
-  resolution: "@babel/parser@npm:8.1.8"
+"@babel/parser@npm:^8.1.5, @babel/parser@npm:^8.1.8, @babel/parser@npm:^8.1.9":
+  version: 8.1.9
+  resolution: "@babel/parser@npm:8.1.9"
   dependencies:
     "@babel/types": "npm:^8.1.8"
   bin:
     parser: bin/babel-parser.js
-  checksum: 10c0/c3b0ffb70ef9796e17a8233a1973d736a39d7958e053f7bb8a90c2d0627606bea553ee6319e58e71a2053750e6c1f8379364c4b609b9c58e8c6928f42a935351
+  checksum: 10c0/2d43df0f01aff1de99011e1abe2603975f9dfa7a5cd6c69b73325320bed4850b517f3d2d6eb25b18b59062b813cab92a7d713f3304f74219433b8e3ecb11a068
   languageName: node
   linkType: hard
 
@@ -3434,9 +3434,9 @@ __metadata:
   linkType: hard
 
 "electron-to-chromium@npm:^1.5.486":
-  version: 1.5.512
-  resolution: "electron-to-chromium@npm:1.5.512"
-  checksum: 10c0/bb9333f2cc15230f09da06d8c99dd687914855124b1768b34e35359ab665a49ef19025377ff6552b24dea166cd08b98cb8008fa9e5df047c3ea474b7085a7199
+  version: 1.5.513
+  resolution: "electron-to-chromium@npm:1.5.513"
+  checksum: 10c0/02038849e92cc6e06f20cf83def5aaa7121e9deba6f82bf7b999691adf7c93182590eb0296505102516b65b5ae8f1378a2d6fd0437e0f2f48c47d01dfa9c9d90
   languageName: node
   linkType: hard
 
@@ -4548,9 +4548,9 @@ __metadata:
   linkType: hard
 
 "node-releases@npm:^2.0.64":
-  version: 2.0.69
-  resolution: "node-releases@npm:2.0.69"
-  checksum: 10c0/1350ab5d7dc1be4e7e62b3c279e532ca0e94c8c40381df6377e5c9a01a75b94f54f537774d03b763116f102f77c9c3a83839fb995ab9b1300e2ed8e4cf6e721a
+  version: 2.0.70
+  resolution: "node-releases@npm:2.0.70"
+  checksum: 10c0/54d21b25ebbca612597d79a20d720b3b09717e9364e363532885813b7c977d496e68adc29d29247bc5eb10103cc20b7f632b7ecfed4abb95b27834ab391de3ed
   languageName: node
   linkType: hard
 
@@ -5046,7 +5046,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"regexpu-core@npm:^6.5.4":
+"regexpu-core@npm:^6.6.0":
   version: 6.6.0
   resolution: "regexpu-core@npm:6.6.0"
   dependencies:
@@ -5715,8 +5715,8 @@ __metadata:
   linkType: hard
 
 "webpack-dev-middleware@npm:^8.3.0, webpack-dev-middleware@npm:^8.8.0":
-  version: 8.9.0
-  resolution: "webpack-dev-middleware@npm:8.9.0"
+  version: 8.9.1
+  resolution: "webpack-dev-middleware@npm:8.9.1"
   dependencies:
     memfs: "npm:^4.68.2"
     mime-db: "npm:^1.54.0"
@@ -5730,7 +5730,7 @@ __metadata:
   peerDependenciesMeta:
     webpack:
       optional: true
-  checksum: 10c0/d18b2a64ad013c5c623541369ce150dea446dbc81bb8ffe069503d91752e162f613309fdededace251eb3ecc2305d644fb737dc6c17afaaffff5489f251b8bcd
+  checksum: 10c0/2d21dc4f46074d60f19717b81121c3036faf15b324844e1fdcb1854bbdfaf91e48485bac1b5fa97b1723fe819f7715541542766eff342821f35b166b3c5276b1
   languageName: node
   linkType: hard
 
@@ -5808,8 +5808,8 @@ __metadata:
   linkType: hard
 
 "webpack@npm:5, webpack@npm:^5, webpack@npm:^5.101.0":
-  version: 5.114.0
-  resolution: "webpack@npm:5.114.0"
+  version: 5.114.1
+  resolution: "webpack@npm:5.114.1"
   dependencies:
     "@types/estree": "npm:^1.0.8"
     "@types/json-schema": "npm:^7.0.15"
@@ -5832,7 +5832,7 @@ __metadata:
       optional: true
   bin:
     webpack: bin/webpack.js
-  checksum: 10c0/3a405cb64fca5a9be0ee5683860ed9b697317d2221c2fa9fd59c927cffe3edf71c4f03ac47bc6c4b1fdec89d381604d9f789eaff733c6f005f01eed5209afe21
+  checksum: 10c0/e98f093f2897931f13aaf5512be8edacf081ebc2ba6d5aecad56c31d15bf9a6bc21035a7a6aa98f9659c5bcd0136214654e52804f622b86a7304e4be7432da4c
   languageName: node
   linkType: hard
 
@@ -5851,8 +5851,8 @@ __metadata:
   linkType: hard
 
 "ws@npm:^8.18.3, ws@npm:^8.23.1":
-  version: 8.23.3
-  resolution: "ws@npm:8.23.3"
+  version: 8.23.4
+  resolution: "ws@npm:8.23.4"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ">=5.0.2"
@@ -5861,7 +5861,7 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: 10c0/ca3dae11b6a6d2f053b094c5bf3d5ecf870b6ffb871229a0e7222a52859e0e6fc67724e45c357ada3dc8a08bddcee85b38d7551be56df28516926adb4a6e1d75
+  checksum: 10c0/81233c045521475503b5d7a36d60103bdafbdbb9640ef2c6413e1f11002cc0c88271ddfe0a0df1370e4d8d2021cffeaf25bab16c01eb4b7946f1b1ab0f31b836
   languageName: node
   linkType: hard
 
