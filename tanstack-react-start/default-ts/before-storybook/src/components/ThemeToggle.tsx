@@ -17,7 +17,10 @@ function getInitialMode(): ThemeMode {
 
 function applyThemeMode(mode: ThemeMode) {
   const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
-  const resolved = mode === 'auto' ? (prefersDark ? 'dark' : 'light') : mode
+  let resolved = prefersDark ? 'dark' : 'light'
+  if (mode !== 'auto') {
+    resolved = mode
+  }
 
   document.documentElement.classList.remove('light', 'dark')
   document.documentElement.classList.add(resolved)
@@ -55,11 +58,24 @@ export default function ThemeToggle() {
   }, [mode])
 
   function toggleMode() {
-    const nextMode: ThemeMode =
-      mode === 'light' ? 'dark' : mode === 'dark' ? 'auto' : 'light'
+    let nextMode: ThemeMode = 'light'
+    if (mode === 'light') {
+      nextMode = 'dark'
+    }
+    if (mode === 'dark') {
+      nextMode = 'auto'
+    }
     setMode(nextMode)
     applyThemeMode(nextMode)
     window.localStorage.setItem('theme', nextMode)
+  }
+
+  let modeLabel = 'Light'
+  if (mode === 'auto') {
+    modeLabel = 'Auto'
+  }
+  if (mode === 'dark') {
+    modeLabel = 'Dark'
   }
 
   const label =
@@ -73,9 +89,9 @@ export default function ThemeToggle() {
       onClick={toggleMode}
       aria-label={label}
       title={label}
-      className="rounded-full border border-[var(--chip-line)] bg-[var(--chip-bg)] px-3 py-1.5 text-sm font-semibold text-[var(--sea-ink)] shadow-[0_8px_22px_rgba(30,90,72,0.08)] transition hover:-translate-y-0.5"
+      className="rounded-full border border-chip-line bg-chip-bg px-3 py-1.5 text-sm font-semibold text-sea-ink shadow-[0_8px_22px_rgba(30,90,72,0.08)] transition hover:-translate-y-0.5"
     >
-      {mode === 'auto' ? 'Auto' : mode === 'dark' ? 'Dark' : 'Light'}
+      {modeLabel}
     </button>
   )
 }

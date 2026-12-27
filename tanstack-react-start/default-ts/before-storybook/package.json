@@ -14,9 +14,10 @@
   "dependencies": {
     "@tailwindcss/vite": "^4.1.18",
     "@tanstack/react-devtools": "0.10.17",
-    "@tanstack/react-router": "1.171.0",
-    "@tanstack/react-router-devtools": "1.167.5",
-    "@tanstack/react-start": "1.170.1",
+    "@tanstack/react-router": "1.172.1",
+    "@tanstack/react-router-devtools": "1.167.7",
+    "@tanstack/react-start": "1.170.3",
+    "@tanstack/router-core": "1.173.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "tailwindcss": "^4.1.18"
@@ -24,6 +25,7 @@
   "devDependencies": {
     "@tailwindcss/typography": "^0.5.16",
     "@tanstack/devtools-vite": "0.8.8",
+    "@tanstack/intent": "0.5.7",
     "@types/node": "^22.10.2",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
@@ -35,6 +37,27 @@
     "onlyBuiltDependencies": [
       "esbuild",
       "lightningcss"
+    ]
+  },
+  "intent": {
+    "skills": [
+      "@tailwindcss/typography",
+      "@tailwindcss/vite",
+      "@tanstack/devtools-vite",
+      "@tanstack/react-devtools",
+      "@tanstack/react-router",
+      "@tanstack/react-router-devtools",
+      "@tanstack/react-start",
+      "@tanstack/router-core",
+      "@types/node",
+      "@types/react",
+      "@types/react-dom",
+      "@vitejs/plugin-react",
+      "react",
+      "react-dom",
+      "tailwindcss",
+      "typescript",
+      "vite"
     ]
   },
   "packageManager": "pnpm@10.34.9+sha512.f49b5a8ea0fdedb44bb3c0c1d6575092a53c2950d95b7ad15df11f17974877a2de3a01c07e934e9b28ce716e51c09a94962c7306d09be2e1e4b18a8c8762fd32"
