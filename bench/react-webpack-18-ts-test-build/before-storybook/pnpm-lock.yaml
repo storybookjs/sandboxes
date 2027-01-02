@@ -1336,8 +1336,8 @@ packages:
     engines: {node: '>=6'}
     hasBin: true
 
-  json-schema-traverse@1.0.0:
-    resolution: {integrity: sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug==}
+  json-schema-traverse@1.1.0:
+    resolution: {integrity: sha512-//F+WGC8uFp9ueYWUKQhHohF6O7Gud7No1BI/o8OsZ/i/m3AshiQbfgyz3tsTrdpATdM9o8/ngzoK2OmGRGeWw==}
 
   json5@2.2.3:
     resolution: {integrity: sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++KpzrylJwSW98t3Nk+U8XOl8FWKOgwtzdb8lXGf6zYwDUzeHMWfxasyg==}
@@ -1809,8 +1809,8 @@ packages:
       webpack-dev-server:
         optional: true
 
-  webpack-dev-middleware@8.9.1:
-    resolution: {integrity: sha512-mhgm35HT7g1KVFMS4pIRPU3Qm83/CwPmGyetCGoJYH1FtpfAV186No2vFo3u+Tg028KNvM85yGal1cKVvIo16w==}
+  webpack-dev-middleware@8.10.0:
+    resolution: {integrity: sha512-1/C/Cm4dxnNTlAqCJCgihU+H+KJyui8fUD9B/iyfFN0/A4T8lroq1xkPiTXcgC6S3ouySqXMdkJOkadsMcL4/A==}
     engines: {node: '>= 20.9.0'}
     peerDependencies:
       webpack: ^5.101.0
@@ -2837,7 +2837,7 @@ snapshots:
     dependencies:
       fast-deep-equal: 3.1.5
       fast-uri: 3.1.9
-      json-schema-traverse: 1.0.0
+      json-schema-traverse: 1.1.0
       require-from-string: 2.0.2
 
   ansi-regex@5.0.1: {}
@@ -3288,7 +3288,7 @@ snapshots:
 
   jsesc@3.1.0: {}
 
-  json-schema-traverse@1.0.0: {}
+  json-schema-traverse@1.1.0: {}
 
   json5@2.2.3: {}
 
@@ -3708,7 +3708,7 @@ snapshots:
       json5: 2.2.3
       webpack-dev-server: 6.4.1(webpack-cli@8.0.0)(webpack@5.114.5)
 
-  webpack-dev-middleware@8.9.1(webpack@5.114.5):
+  webpack-dev-middleware@8.10.0(webpack@5.114.5):
     dependencies:
       memfs: 4.80.1
       mime-db: 1.54.0
@@ -3740,7 +3740,7 @@ snapshots:
       schema-utils: 4.8.8(webpack@5.114.5)
       serve-index: 1.9.2
       watchpack: 2.8.1
-      webpack-dev-middleware: 8.9.1(webpack@5.114.5)
+      webpack-dev-middleware: 8.10.0(webpack@5.114.5)
       ws: 8.23.4
     optionalDependencies:
       webpack: 5.114.5(webpack-cli@8.0.0)
